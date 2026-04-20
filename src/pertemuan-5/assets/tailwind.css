@@ -12,6 +12,18 @@
     src: url('/fonts/Poppins-Regular.ttf');
 }
 
+@font-face {
+    font-family: 'Inter';
+    src: url('/fonts/Inter_18pt-Regular.ttf');
+    font-weight: 400;
+}
+
+@font-face {
+    font-family: 'Inter';
+    src: url('/fonts/Inter_18pt-Bold.ttf');
+    font-weight: 700;
+}
+
 @layer base {
     html {
         font-family: 'Poppins', sans-serif;
@@ -80,7 +92,7 @@
 }
 
 #logo-title {
-    font-family: var(--font-barlow);
+    font-family: 'Barlow', sans-serif;
     font-size: 2rem;
     font-weight: 700;
     letter-spacing: 0.02em;
@@ -160,6 +172,7 @@
     cursor: pointer;
     transition: transform 0.2s ease, background 0.2s ease, color 0.2s ease, font-weight 0.2s ease;
     text-align: left;
+    text-decoration: none;
 }
 
 .sidebar-menu-button span {
@@ -445,7 +458,7 @@
 }
 
 #page-title {
-    font-family: var(--font-barlow);
+    font-family: 'Barlow', sans-serif;
     font-size: 1.9rem;
     font-weight: 700;
     color: #111827;
@@ -538,7 +551,7 @@
 }
 
 .stat-count {
-    font-family: var(--font-barlow);
+    font-family: 'Barlow', sans-serif;
     font-size: 1.55rem;
     font-weight: 700;
     line-height: 1;
@@ -583,7 +596,7 @@
 }
 
 .panel-title {
-    font-family: var(--font-barlow);
+    font-family: 'Barlow', sans-serif;
     font-size: 1.2rem;
     font-weight: 700;
     color: #111827;
@@ -592,7 +605,7 @@
 
 .quick-add-form {
     display: grid;
-    grid-template-columns: repeat(6, minmax(0, 1fr));
+    grid-template-columns: repeat(5, minmax(0, 1fr));
     gap: 10px;
     margin-bottom: 14px;
     align-items: center;

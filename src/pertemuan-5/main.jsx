@@ -12,21 +12,7 @@ const initialMenuItems = [
     { id: "customers", label: "Customers", removable: false },
 ];
 
-const orderRows = [
-    { id: "001", customer: "habib", item: "Ayam", total: "Rp.78.000", status: "Preparing" },
-    { id: "002", customer: "syadira", item: "Kebab", total: "Rp.92.000", status: "On Delivery" },
-    { id: "003", customer: "akbar", item: "Burger", total: "Rp.105.000", status: "Delivered" },
-    { id: "004", customer: "budi", item: "Coffe", total: "Rp.64.000", status: "Canceled" },
-    { id: "005", customer: "andi", item: "Pizza", total: "Rp.88.000", status: "Preparing" },
-];
 
-const customerRows = [
-    { id: "001", name: "habib", email: "habib@email.com", totalOrder: 14, city: "Bandung", tier: "Gold" },
-    { id: "002", name: "syadira ", email: "syadira@email.com", totalOrder: 9, city: "Jakarta", tier: "Silver" },
-    { id: "003", name: "akbar", email: "akbar@email.com", totalOrder: 21, city: "Surabaya", tier: "Platinum" },
-    { id: "004", name: "budi", email: "budi@email.com", totalOrder: 5, city: "Malang", tier: "Bronze" },
-    { id: "005", name: "andi", email: "andi@email.com", totalOrder: 12, city: "Semarang", tier: "Gold" },
-];
 
 
 // Mengubah teks rupiah seperti Rp.78.000 menjadi angka agar bisa dijumlahkan.
